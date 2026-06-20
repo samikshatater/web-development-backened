@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <h1>HEY WELCOME TO OUR SITE</h1>
+    <a class="click" href="/create"> click the link </a>
+    <br/>
+
+    <% posts.forEach(post => { %>
+        <a class="post" href="/post/<%= post.id %>"> post <%= post.id %>  <%= post.title %> </a>
+           
+        <a class="edit" href="/edit/<%= post.id %>"> Edit</a>
+      
+        <a class="delete" href="/delete/<%= post.id %>">delete</a>
+        <br/>
+    <% }) %>
+
+    <%- include("partials/footer") %>
+    
+</body>
+</html>

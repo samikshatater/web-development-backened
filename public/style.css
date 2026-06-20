@@ -1,0 +1,76 @@
+body {
+  background: #222;
+  font-family: -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui,
+    helvetica neue, helvetica, Ubuntu, roboto, noto, arial, sans-serif;
+  color: hotpink;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  line-height: 3;
+}
+
+
+.click{
+  
+  color: bisque;
+  .chewy-regular {
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+  
+}
+.title{
+  font-size: 30px;
+  margin-top: 100px;
+  width: 500px;
+  height: 50px;
+  background-color: rgb(143, 189, 126);
+  color: rgb(21, 20, 21);
+  .chewy-regular {
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+  
+
+}
+.content{
+  font-size: 20px;
+  margin-top: 60px;
+  width: 500px;
+  height: 500px;
+  background-color: cornsilk;
+  color: crimson;
+  .chewy-regular {
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+}
+.button{
+  font-size: 20px;
+  width: 200px;
+  height: 50px;
+  color: crimson;
+  background-color: cornsilk;
+}
+
+.post{
+    color: bisque;
+  .chewy-regular {
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+}
+}
+
+footer{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  padding: 10px 20px;
+  
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit</title>
+    <link rel="stylesheet" href="/style.css" >
+</head>
+<body>
+    <form action="/edit/<%= post.id %>" method="post">
+        <input class="title" type="text" name="title" value="<%= post.title %>" >
+        <br/>
+        <textarea class="content" name="content"> <%= post.content %> </textarea>
+        <br/>
+        <button class="button" type="submit">Submit</button>
+
+
+
+    </form>
+    <%- include("partials/footer") %>
+    
+</body>
+</html>
